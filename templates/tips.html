@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block title %}Consejos de Reciclaje{% endblock %}
+{% block content %}
+<h2>Comparte tu consejo de reciclaje</h2>
+<form method="POST">
+    <label>Tu nombre:</label><br>
+    <input type="text" name="nombre" required><br><br>
+    <label>Tu consejo:</label><br>
+    <textarea name="sugerencia" rows="4" required></textarea><br><br>
+    <button type="submit">Enviar</button>
+</form>
+
+{% if nombre and sugerencia %}
+    <h3>Gracias {{ nombre }} por tu consejo:</h3>
+    <blockquote>{{ sugerencia }}</blockquote>
+{% endif %}
+{% endblock %}

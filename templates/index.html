@@ -1,0 +1,8 @@
+{% extends 'base.html' %}
+{% block title %}Inicio - Reciclaje{% endblock %}
+{% block content %}
+<h2>Bienvenido</h2>
+<p>Este es un proyecto sencillo en Flask para aprender cómo funciona un servidor web.</p>
+<p>El tema elegido es el <strong>reciclaje de residuos</strong>, porque es importante cuidar nuestro planeta.</p>
+<img src="{{ url_for('static', filename='images/recycle.svg') }}" alt="Reciclaje" width="150">
+{% endblock %}
